@@ -77,25 +77,4 @@
 ### 📊 GitHub Stats & Streak
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Jamshidbek-Valijonov&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jamshidbek-Valijonov&layout=compact&langs_count=6&theme=tokyonight&hide_border=true"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Jamshidbek-Valijonov&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-### 🛡️ TryHackMe Progress
-
-<div align="center">
-  <!-- Замени ТВОЙ_НИК_THM на свой ник в TryHackMe -->
-  <img src="https://tryhackme-badges.s3.amazonaws.com/ТВОЙ_НИК_THM.png" alt="TryHackMe Badge" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:0f172a&height=100&section=footer" width="100%" />
-</div>
+  <img height="175em" src="
